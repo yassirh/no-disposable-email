@@ -1,6 +1,6 @@
 {
   "name": "no-disposable-email",
-  "version": "1.0.20261121",
+  "version": "1.0.20261218",
   "main": "index.js",
   "bin": {
     "no-disposable-email": "bin/no-disposable-email"
